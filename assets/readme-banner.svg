@@ -1,0 +1,186 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 330" width="1200" height="330" role="img" aria-labelledby="bTitle bDesc">
+  <title id="bTitle">Ikelos — tactical website cloner and web-recon engine</title>
+  <desc id="bDesc">Animated banner for Ikelos: twin mirrored browser windows inside a neon cyan hexagon with rotating calibration rings, Go, Bubble Tea TUI and goquery.</desc>
+  <defs>
+    <radialGradient id="bgGlow" cx="16%" cy="50%" r="68%">
+      <stop offset="0%" stop-color="#082836"/>
+      <stop offset="45%" stop-color="#071620"/>
+      <stop offset="100%" stop-color="#050B12"/>
+    </radialGradient>
+    <radialGradient id="emblemHalo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0.42"/>
+      <stop offset="50%" stop-color="#06B6D4" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#00F0FF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gridFade" cx="18%" cy="50%" r="62%">
+      <stop offset="0%" stop-color="#fff"/>
+      <stop offset="50%" stop-color="#777"/>
+      <stop offset="100%" stop-color="#000"/>
+    </radialGradient>
+    <mask id="hexMask">
+      <rect x="0" y="0" width="1200" height="330" fill="url(#gridFade)"/>
+    </mask>
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="55%" stop-color="#ECFEFF"/>
+      <stop offset="100%" stop-color="#7DF9FF"/>
+    </linearGradient>
+    <linearGradient id="panelFill" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0C2533"/>
+      <stop offset="100%" stop-color="#071620"/>
+    </linearGradient>
+    <linearGradient id="mirrorAxis" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#7DF9FF"/>
+      <stop offset="75%" stop-color="#7DF9FF"/>
+      <stop offset="100%" stop-color="#00F0FF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="hexStroke" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7DF9FF"/>
+      <stop offset="50%" stop-color="#00F0FF"/>
+      <stop offset="100%" stop-color="#0E7490"/>
+    </linearGradient>
+    <linearGradient id="scanLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#00F0FF" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#00F0FF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="titleBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F0FF"/>
+      <stop offset="65%" stop-color="#0891B2" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#0E7490" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <pattern id="hexPattern" width="46" height="79.67" patternUnits="userSpaceOnUse">
+      <path d="M23,0 L0,13.28 L0,39.83 L23,53.12 L46,39.83 L46,13.28 Z M23,53.12 L0,66.4 L0,79.67 M23,53.12 L46,66.4 L46,79.67"
+            fill="none" stroke="#0E2C3D" stroke-width="1"/>
+    </pattern>
+    <clipPath id="mirrorClip">
+      <polygon points="128,100 178,90 178,236 128,224"/>
+      <polygon points="248,100 198,90 198,236 248,224"/>
+    </clipPath>
+    <style>
+      .sans { font-family: system-ui, -apple-system, 'Segoe UI', sans-serif; }
+      .mono { font-family: ui-monospace, 'Cascadia Code', 'DejaVu Sans Mono', monospace; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="1200" height="330" fill="url(#bgGlow)"/>
+  <rect x="0" y="0" width="1200" height="330" fill="url(#hexPattern)" opacity="0.85" mask="url(#hexMask)"/>
+
+  <g fill="none" stroke="#0D2838" stroke-width="1.2">
+    <polygon points="1075.00,-45.00 1256.87,60.00 1256.87,270.00 1075.00,375.00 893.13,270.00 893.13,60.00"/>
+    <polygon points="1075.00,-13.00 1229.15,76.00 1229.15,254.00 1075.00,343.00 920.85,254.00 920.85,76.00"/>
+    <path d="M840 30 L1010 30 L1030 50 L1150 50"/>
+    <path d="M880 302 L1060 302 L1080 282 L1170 282"/>
+  </g>
+
+  <rect x="1.5" y="1.5" width="1197" height="327" rx="14" fill="none" stroke="#133A4C" stroke-width="1.5"/>
+  <rect x="7" y="7" width="1186" height="316" rx="10" fill="none" stroke="#0D2634" stroke-width="1"/>
+  <path d="M1.5 48 L1.5 15 Q1.5 1.5 15 1.5 L48 1.5" fill="none" stroke="#00F0FF" stroke-width="2.5"/>
+  <path d="M1152 1.5 L1185 1.5 Q1198.5 1.5 1198.5 15 L1198.5 48" fill="none" stroke="#00F0FF" stroke-width="2.5"/>
+  <path d="M1.5 282 L1.5 315 Q1.5 328.5 15 328.5 L48 328.5" fill="none" stroke="#0891B2" stroke-width="2"/>
+  <path d="M1152 328.5 L1185 328.5 Q1198.5 328.5 1198.5 315 L1198.5 282" fill="none" stroke="#0891B2" stroke-width="2"/>
+  <rect x="370" y="8" width="470" height="2" fill="url(#scanLine)" opacity="0.55"/>
+
+  <g>
+    <circle cx="188" cy="165" r="166" fill="url(#emblemHalo)">
+      <animate attributeName="opacity" values="0.45;0.95;0.45" dur="4.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="188" cy="165" r="100" fill="none" stroke="#00F0FF" stroke-width="1.5" opacity="0">
+      <animate attributeName="r" values="100;158" dur="4s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.5;0" dur="4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="188" cy="165" r="100" fill="none" stroke="#7DF9FF" stroke-width="1.1" opacity="0">
+      <animate attributeName="r" values="100;158" dur="4s" begin="-2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.45;0" dur="4s" begin="-2s" repeatCount="indefinite"/>
+    </circle>
+
+    <g>
+      <animateTransform attributeName="transform" type="rotate" from="0 188 165" to="360 188 165" dur="90s" repeatCount="indefinite"/>
+      <circle cx="188" cy="165" r="125" fill="none" stroke="#155E75" stroke-width="1"/>
+      <line x1="314.00" y1="165.00" x2="322.00" y2="165.00" stroke="#00F0FF" stroke-width="1.8" opacity="0.85"/><line x1="316.51" y1="176.24" x2="321.49" y2="176.68" stroke="#0E7490" stroke-width="1" opacity="0.85"/><line x1="315.04" y1="187.40" x2="319.96" y2="188.27" stroke="#0E7490" stroke-width="1" opacity="0.85"/><line x1="312.60" y1="198.39" x2="317.43" y2="199.68" stroke="#0E7490" stroke-width="1" opacity="0.85"/><line x1="309.22" y1="209.12" x2="313.92" y2="210.83" stroke="#0E7490" stroke-width="1" opacity="0.85"/><line x1="304.91" y1="219.52" x2="309.45" y2="221.63" stroke="#0E7490" stroke-width="1" opacity="0.85"/><line x1="297.12" y1="228.00" x2="304.05" y2="232.00" stroke="#00F0FF" stroke-width="1.8" opacity="0.85"/><line x1="293.67" y1="238.99" x2="297.77" y2="241.86" stroke="#0E7490" stroke-width="1" opacity="0.85"/><line x1="286.82" y1="247.92" x2="290.65" y2="251.13" stroke="#0E7490" stroke-width="1" opacity="0.85"/><line x1="279.22" y1="256.22" x2="282.75" y2="259.75" stroke="#0E7490" stroke-width="1" opacity="0.85"/><line x1="270.92" y1="263.82" x2="274.13" y2="267.65" stroke="#0E7490" stroke-width="1" opacity="0.85"/><line x1="261.99" y1="270.67" x2="264.86" y2="274.77" stroke="#0E7490" stroke-width="1" opacity="0.85"/><line x1="251.00" y1="274.12" x2="255.00" y2="281.05" stroke="#00F0FF" stroke-width="1.8" opacity="0.85"/><line x1="242.52" y1="281.91" x2="244.63" y2="286.45" stroke="#0E7490" stroke-width="1" opacity="0.85"/><line x1="232.12" y1="286.22" x2="233.83" y2="290.92" stroke="#0E7490" stroke-width="1" opacity="0.85"/><line x1="221.39" y1="289.60" x2="222.68" y2="294.43" stroke="#0E7490" stroke-width="1" opacity="0.85"/><line x1="210.40" y1="292.04" x2="211.27" y2="296.96" stroke="#0E7490" stroke-width="1" opacity="0.85"/><line x1="199.24" y1="293.51" x2="199.68" y2="298.49" stroke="#0E7490" stroke-width="1" opacity="0.85"/><line x1="188.00" y1="291.00" x2="188.00" y2="299.00" stroke="#00F0FF" stroke-width="1.8" opacity="0.85"/><line x1="176.76" y1="293.51" x2="176.32" y2="298.49" stroke="#0E7490" stroke-width="1" opacity="0.85"/><line x1="165.60" y1="292.04" x2="164.73" y2="296.96" stroke="#0E7490" stroke-width="1" opacity="0.85"/><line x1="154.61" y1="289.60" x2="153.32" y2="294.43" stroke="#0E7490" stroke-width="1" opacity="0.85"/><line x1="143.88" y1="286.22" x2="142.17" y2="290.92" stroke="#0E7490" stroke-width="1" opacity="0.85"/><line x1="133.48" y1="281.91" x2="131.37" y2="286.45" stroke="#0E7490" stroke-width="1" opacity="0.85"/><line x1="125.00" y1="274.12" x2="121.00" y2="281.05" stroke="#00F0FF" stroke-width="1.8" opacity="0.85"/><line x1="114.01" y1="270.67" x2="111.14" y2="274.77" stroke="#0E7490" stroke-width="1" opacity="0.85"/><line x1="105.08" y1="263.82" x2="101.87" y2="267.65" stroke="#0E7490" stroke-width="1" opacity="0.85"/><line x1="96.78" y1="256.22" x2="93.25" y2="259.75" stroke="#0E7490" stroke-width="1" opacity="0.85"/><line x1="89.18" y1="247.92" x2="85.35" y2="251.13" stroke="#0E7490" stroke-width="1" opacity="0.85"/><line x1="82.33" y1="238.99" x2="78.23" y2="241.86" stroke="#0E7490" stroke-width="1" opacity="0.85"/><line x1="78.88" y1="228.00" x2="71.95" y2="232.00" stroke="#00F0FF" stroke-width="1.8" opacity="0.85"/><line x1="71.09" y1="219.52" x2="66.55" y2="221.63" stroke="#0E7490" stroke-width="1" opacity="0.85"/><line x1="66.78" y1="209.12" x2="62.08" y2="210.83" stroke="#0E7490" stroke-width="1" opacity="0.85"/><line x1="63.40" y1="198.39" x2="58.57" y2="199.68" stroke="#0E7490" stroke-width="1" opacity="0.85"/><line x1="60.96" y1="187.40" x2="56.04" y2="188.27" stroke="#0E7490" stroke-width="1" opacity="0.85"/><line x1="59.49" y1="176.24" x2="54.51" y2="176.68" stroke="#0E7490" stroke-width="1" opacity="0.85"/><line x1="62.00" y1="165.00" x2="54.00" y2="165.00" stroke="#00F0FF" stroke-width="1.8" opacity="0.85"/><line x1="59.49" y1="153.76" x2="54.51" y2="153.32" stroke="#0E7490" stroke-width="1" opacity="0.85"/><line x1="60.96" y1="142.60" x2="56.04" y2="141.73" stroke="#0E7490" stroke-width="1" opacity="0.85"/><line x1="63.40" y1="131.61" x2="58.57" y2="130.32" stroke="#0E7490" stroke-width="1" opacity="0.85"/><line x1="66.78" y1="120.88" x2="62.08" y2="119.17" stroke="#0E7490" stroke-width="1" opacity="0.85"/><line x1="71.09" y1="110.48" x2="66.55" y2="108.37" stroke="#0E7490" stroke-width="1" opacity="0.85"/><line x1="78.88" y1="102.00" x2="71.95" y2="98.00" stroke="#00F0FF" stroke-width="1.8" opacity="0.85"/><line x1="82.33" y1="91.01" x2="78.23" y2="88.14" stroke="#0E7490" stroke-width="1" opacity="0.85"/><line x1="89.18" y1="82.08" x2="85.35" y2="78.87" stroke="#0E7490" stroke-width="1" opacity="0.85"/><line x1="96.78" y1="73.78" x2="93.25" y2="70.25" stroke="#0E7490" stroke-width="1" opacity="0.85"/><line x1="105.08" y1="66.18" x2="101.87" y2="62.35" stroke="#0E7490" stroke-width="1" opacity="0.85"/><line x1="114.01" y1="59.33" x2="111.14" y2="55.23" stroke="#0E7490" stroke-width="1" opacity="0.85"/><line x1="125.00" y1="55.88" x2="121.00" y2="48.95" stroke="#00F0FF" stroke-width="1.8" opacity="0.85"/><line x1="133.48" y1="48.09" x2="131.37" y2="43.55" stroke="#0E7490" stroke-width="1" opacity="0.85"/><line x1="143.88" y1="43.78" x2="142.17" y2="39.08" stroke="#0E7490" stroke-width="1" opacity="0.85"/><line x1="154.61" y1="40.40" x2="153.32" y2="35.57" stroke="#0E7490" stroke-width="1" opacity="0.85"/><line x1="165.60" y1="37.96" x2="164.73" y2="33.04" stroke="#0E7490" stroke-width="1" opacity="0.85"/><line x1="176.76" y1="36.49" x2="176.32" y2="31.51" stroke="#0E7490" stroke-width="1" opacity="0.85"/><line x1="188.00" y1="39.00" x2="188.00" y2="31.00" stroke="#00F0FF" stroke-width="1.8" opacity="0.85"/><line x1="199.24" y1="36.49" x2="199.68" y2="31.51" stroke="#0E7490" stroke-width="1" opacity="0.85"/><line x1="210.40" y1="37.96" x2="211.27" y2="33.04" stroke="#0E7490" stroke-width="1" opacity="0.85"/><line x1="221.39" y1="40.40" x2="222.68" y2="35.57" stroke="#0E7490" stroke-width="1" opacity="0.85"/><line x1="232.12" y1="43.78" x2="233.83" y2="39.08" stroke="#0E7490" stroke-width="1" opacity="0.85"/><line x1="242.52" y1="48.09" x2="244.63" y2="43.55" stroke="#0E7490" stroke-width="1" opacity="0.85"/><line x1="251.00" y1="55.88" x2="255.00" y2="48.95" stroke="#00F0FF" stroke-width="1.8" opacity="0.85"/><line x1="261.99" y1="59.33" x2="264.86" y2="55.23" stroke="#0E7490" stroke-width="1" opacity="0.85"/><line x1="270.92" y1="66.18" x2="274.13" y2="62.35" stroke="#0E7490" stroke-width="1" opacity="0.85"/><line x1="279.22" y1="73.78" x2="282.75" y2="70.25" stroke="#0E7490" stroke-width="1" opacity="0.85"/><line x1="286.82" y1="82.08" x2="290.65" y2="78.87" stroke="#0E7490" stroke-width="1" opacity="0.85"/><line x1="293.67" y1="91.01" x2="297.77" y2="88.14" stroke="#0E7490" stroke-width="1" opacity="0.85"/><line x1="297.12" y1="102.00" x2="304.05" y2="98.00" stroke="#00F0FF" stroke-width="1.8" opacity="0.85"/><line x1="304.91" y1="110.48" x2="309.45" y2="108.37" stroke="#0E7490" stroke-width="1" opacity="0.85"/><line x1="309.22" y1="120.88" x2="313.92" y2="119.17" stroke="#0E7490" stroke-width="1" opacity="0.85"/><line x1="312.60" y1="131.61" x2="317.43" y2="130.32" stroke="#0E7490" stroke-width="1" opacity="0.85"/><line x1="315.04" y1="142.60" x2="319.96" y2="141.73" stroke="#0E7490" stroke-width="1" opacity="0.85"/><line x1="316.51" y1="153.76" x2="321.49" y2="153.32" stroke="#0E7490" stroke-width="1" opacity="0.85"/>
+    </g>
+    <g>
+      <animateTransform attributeName="transform" type="rotate" from="360 188 165" to="0 188 165" dur="34s" repeatCount="indefinite"/>
+      <circle cx="188" cy="165" r="116" fill="none" stroke="#00F0FF" stroke-width="1.4" stroke-dasharray="4 10" opacity="0.7"/>
+    </g>
+    <circle r="3.6" fill="#A5F3FC" filter="url(#softGlow)">
+      <animateMotion dur="12s" repeatCount="indefinite" path="M188 41 A124 124 0 1 1 187.9 41 Z"/>
+    </circle>
+
+    <polygon points="188.00,67.00 272.87,116.00 272.87,214.00 188.00,263.00 103.13,214.00 103.13,116.00" fill="#06131D" stroke="url(#hexStroke)" stroke-width="3"/>
+    <polygon points="188.00,77.00 264.21,121.00 264.21,209.00 188.00,253.00 111.79,209.00 111.79,121.00" fill="none" stroke="#155E75" stroke-width="1.1"/>
+    <polygon points="188.00,77.00 264.21,121.00 264.21,209.00 188.00,253.00 111.79,209.00 111.79,121.00" fill="none" stroke="#00F0FF" stroke-width="1.8" stroke-dasharray="60 500" stroke-linecap="round">
+      <animate attributeName="stroke-dashoffset" from="0" to="-560" dur="8s" repeatCount="indefinite"/>
+    </polygon>
+
+    <g filter="url(#softGlow)">
+      <polygon points="136,118 178,106 178,224 136,212" fill="url(#panelFill)" stroke="#00F0FF" stroke-width="2"/>
+      <polygon points="136,118 178,106 178,121 136,133" fill="#00F0FF" opacity="0.92"/><line x1="142" y1="142" x2="172" y2="133.8" stroke="#7DF9FF" stroke-width="4" stroke-linecap="square"/><line x1="142" y1="155" x2="172" y2="146.8" stroke="#0891B2" stroke-width="4" stroke-linecap="square"/><line x1="142" y1="168" x2="164" y2="161.8" stroke="#0891B2" stroke-width="4" stroke-linecap="square"/><polygon points="142,179 157,174.7 157,195 142,199.3" fill="#0E7490" stroke="#38BDF8" stroke-width="1"/><line x1="163" y1="178" x2="172" y2="175.4" stroke="#7DF9FF" stroke-width="3.5"/><line x1="163" y1="189" x2="172" y2="186.4" stroke="#38BDF8" stroke-width="3.5"/>
+      <polygon points="240,118 198,106 198,224 240,212" fill="url(#panelFill)" stroke="#00F0FF" stroke-width="1.8" stroke-dasharray="5 3"/>
+      <g opacity="0.9"><animate attributeName="opacity" values="0.25;1;0.25" dur="3.6s" begin="-0.0s" repeatCount="indefinite"/><polygon points="240.0,118.0 198.0,106.0 198.0,121.0 240.0,133.0" fill="#00F0FF" opacity="0.55"/></g><g opacity="0.9"><animate attributeName="opacity" values="0.25;1;0.25" dur="3.6s" begin="-0.4s" repeatCount="indefinite"/><line x1="234.0" y1="142.0" x2="204.0" y2="133.8" stroke="#7DF9FF" stroke-width="4" stroke-linecap="square"/></g><g opacity="0.9"><animate attributeName="opacity" values="0.25;1;0.25" dur="3.6s" begin="-0.8s" repeatCount="indefinite"/><line x1="234.0" y1="155.0" x2="204.0" y2="146.8" stroke="#0891B2" stroke-width="4" stroke-linecap="square"/></g><g opacity="0.9"><animate attributeName="opacity" values="0.25;1;0.25" dur="3.6s" begin="-1.2s" repeatCount="indefinite"/><line x1="234.0" y1="168.0" x2="212.0" y2="161.8" stroke="#0891B2" stroke-width="4" stroke-linecap="square"/></g><g opacity="0.9"><animate attributeName="opacity" values="0.25;1;0.25" dur="3.6s" begin="-1.6s" repeatCount="indefinite"/><polygon points="234.0,179.0 219.0,174.7 219.0,195.0 234.0,199.3" fill="#0E7490" stroke="#38BDF8" stroke-width="1"/></g><g opacity="0.9"><animate attributeName="opacity" values="0.25;1;0.25" dur="3.6s" begin="-2.0s" repeatCount="indefinite"/><line x1="213.0" y1="178.0" x2="204.0" y2="175.4" stroke="#7DF9FF" stroke-width="3.5"/></g><g opacity="0.9"><animate attributeName="opacity" values="0.25;1;0.25" dur="3.6s" begin="-2.4s" repeatCount="indefinite"/><line x1="213.0" y1="189.0" x2="204.0" y2="186.4" stroke="#38BDF8" stroke-width="3.5"/></g>
+    </g>
+
+    <g clip-path="url(#mirrorClip)">
+      <rect x="118" y="100" width="140" height="5" fill="url(#scanLine)">
+        <animate attributeName="y" values="100;228;100" dur="4.8s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+
+    <line x1="188" y1="90" x2="188" y2="240" stroke="url(#mirrorAxis)" stroke-width="3" filter="url(#softGlow)"/>
+    <polygon points="188,86 193,92 188,98 183,92" fill="#7DF9FF"/>
+    <polygon points="188,232 193,238 188,244 183,238" fill="#7DF9FF"/>
+  </g>
+
+  <line x1="358" y1="56" x2="358" y2="274" stroke="#133A4C" stroke-width="1"/>
+  <polygon points="358,50 362,56 358,62 354,56" fill="#00F0FF"/>
+  <polygon points="358,268 362,274 358,280 354,274" fill="#00F0FF"/>
+
+  <g class="sans">
+    <polygon points="378,71 383,76 378,81 373,76" fill="#00F0FF"/>
+    <text x="393" y="81" class="mono" font-size="14" letter-spacing="2" fill="#7DF9FF">TACTICAL CLONING · WEB-RECON</text>
+    <circle cx="704" cy="76" r="3.5" fill="#00F0FF">
+      <animate attributeName="opacity" values="1;0.25;1" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="718" y="81" class="mono" font-size="14" letter-spacing="2" fill="#9CA3AF">GO 1.24 · BUBBLE TEA</text>
+
+    <text x="372" y="152" font-size="84" font-weight="800" letter-spacing="14" fill="url(#titleGrad)">IKELOS</text>
+    <rect x="376" y="165" width="540" height="2" fill="url(#titleBar)"/>
+    <rect x="376" y="164" width="90" height="4" rx="2" fill="#00F0FF" filter="url(#softGlow)">
+      <animate attributeName="x" values="376;820;376" dur="7s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.4 0 0.6 1;0.4 0 0.6 1"/>
+    </rect>
+
+    <text x="376" y="202" font-size="23" font-style="italic" fill="#7DF9FF">Absorb. Replicate. Browse offline — dream in replica.</text>
+    <text x="376" y="233" class="mono" font-size="16" letter-spacing="0.2" fill="#9CA3AF">GOQUERY SURGERY <tspan fill="#00F0FF">·</tspan> BOUNDED POOL <tspan fill="#00F0FF">·</tspan> OFFLINE MIRROR</text>
+  </g>
+
+  <g class="mono" font-size="15" font-weight="700" text-anchor="middle">
+    <polygon points="378,254 598,254 606,262 606,280 598,288 378,288 370,280 370,262" fill="#0A1B26" stroke="#0891B2" stroke-width="1.3"/>
+    <text x="488" y="274" fill="#F5F7FA">MIRROR <tspan fill="#00F0FF">·</tspan> SHADOW <tspan fill="#00F0FF">·</tspan> BLITZ</text>
+
+    <polygon points="622,254 746,254 754,262 754,280 746,288 622,288 614,280 614,262" fill="#0A1B26" stroke="#0891B2" stroke-width="1.3"/>
+    <text x="684" y="274" fill="#F5F7FA">WORKERS</text>
+
+    <polygon points="770,254 966,254 974,262 974,280 966,288 770,288 762,280 762,262" fill="#0A1B26" stroke="#0891B2" stroke-width="1.3"/>
+    <text x="868" y="274" fill="#F5F7FA">HTML / CSS <tspan fill="#00F0FF" font-weight="400">REWRITE</tspan></text>
+
+    <polygon points="990,254 1110,254 1118,262 1118,280 1110,288 990,288 982,280 982,262" fill="#0A1B26" stroke="#0891B2" stroke-width="1.3"/>
+    <text x="1050" y="274" fill="#F5F7FA">GOQUERY</text>
+  </g>
+
+  <line x1="376" y1="312" x2="1135" y2="312" stroke="#133A4C" stroke-width="1.5"/>
+  <line x1="376" y1="312" x2="536" y2="312" stroke="url(#scanLine)" stroke-width="2.5">
+    <animate attributeName="x1" values="376;975;376" dur="6s" repeatCount="indefinite"/>
+    <animate attributeName="x2" values="536;1135;536" dur="6s" repeatCount="indefinite"/>
+  </line>
+  <circle r="4" fill="#7DF9FF" filter="url(#softGlow)">
+    <animateMotion path="M 376 312 L 1135 312" dur="5.5s" repeatCount="indefinite"/>
+  </circle>
+</svg>
