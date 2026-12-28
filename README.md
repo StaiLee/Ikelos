@@ -248,7 +248,7 @@ The dashboard displays `MEM` (heap allocated MB via `runtime.ReadMemStats`), `GR
 
 Ikelos is built for **digital archiving, offline reading, security research and authorized testing**. Mirroring websites you do not own or lack permission to test may violate terms of service, rate limits or copyright law. Keep `robots.txt` respected unless you have a reason and authorization to override it, prefer `SHADOW` or modest `-threads` against fragile targets, and route traffic deliberately when using proxies.
 
-Found a vulnerability in Ikelos? Please **do not open a public issue** — follow [SECURITY.md](SECURITY.md) and report it privately by email to **ilyesstaili@gmail.com** (initial response target: within 72 hours).
+Found a vulnerability in Ikelos? Please **do not open a public issue** — follow [SECURITY.md](SECURITY.md) and report it privately by email to **102300908+StaiLee@users.noreply.github.com** (initial response target: within 72 hours).
 
 ### License
 
